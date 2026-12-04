@@ -1,0 +1,30 @@
+# Settings for `teardown screen`: which companies to consider and how to model a turnaround.
+
+[screen]
+# Software, internet, data-processing, advertising, publishing and education services.
+sic_codes = [2741, 4899, 7310, 7370, 7371, 7372, 7373, 7374, 7389, 8200]
+exchanges = ["Nasdaq", "NYSE"]
+min_revenue = 100_000_000
+max_revenue = 5_000_000_000
+min_gross_margin = 0.55
+min_rnd_pct = 0.05
+max_growth = 0.10          # mature businesses only; the past targets grew -5% to 0%
+max_offer_equity = 6_000_000_000
+premium = 0.80             # takeover premium over the current share price
+payback_target = 7.0       # years
+bandwidth = 1.0            # similarity kernel width, in standard deviations
+top = 15
+
+[monte_carlo]
+revenue_mean = -0.05
+revenue_sd = 0.08
+margin_mean = 0.01
+margin_sd = 0.02
+cut_low = 0.20
+cut_mode = 0.40
+cut_high = 0.60
+exit_multiple_low = 8.0
+exit_multiple_high = 14.0
+tax_rate = 0.25
+paths = 2000
+seed = 7
