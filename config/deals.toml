@@ -1,0 +1,30 @@
+# Deals announced by Bending Spoons for companies that filed 10-Ks with the SEC.
+# equity_value = headline deal value; base_year = last fiscal year reported before announcement.
+
+[brightcove]
+name = "Brightcove"
+cik = 1313275
+equity_value = 233_000_000
+price_per_share = 4.45
+announced = "2024-11-25"
+base_year = 2023
+source = "https://techcrunch.com/2024/11/25/bending-spoons-is-taking-video-platform-brightcove-private-in-233m-acquisition"
+
+[vimeo]
+name = "Vimeo"
+cik = 1837686
+equity_value = 1_380_000_000
+price_per_share = 7.85
+announced = "2025-09-10"
+base_year = 2024
+source = "https://www.globenewswire.com/news-release/2025/09/10/3147770/0/en/vimeo-enters-into-definitive-agreement-to-be-acquired-by-bending-spoons-for-1-38-billion.html"
+
+[eventbrite]
+name = "Eventbrite"
+cik = 1475115
+equity_value = 500_000_000
+price_per_share = 4.50
+announced = "2025-12-02"
+base_year = 2024
+source = "https://businesswire.com/news/home/20251202408560/en/Eventbrite-Enters-into-Definitive-Agreement-to-Be-Acquired-by-Bending-Spoons-for-Roughly-$500-Million-to-Accelerate-Eventbrites-Next-Phase-of-Growth"
+notes = "Eventbrite's cash includes ticket money it holds for event creators before paying it out ('accounts payable, creators'). The model subtracts that liability from usable cash; ignoring it would understate the price paid by about $300M. Eventbrite also pays creators advances, which this model does not net off."
