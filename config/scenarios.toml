@@ -1,0 +1,20 @@
+# Illustrative turnaround cases. Cuts are the share of each cost line removed;
+# revenue_change is the net effect of price changes and churn; gross_margin_change is in points.
+
+[status_quo]
+name = "Status quo"
+
+[lean]
+name = "Lean operations"
+revenue_change = 0.0
+research_development_cut = 0.25
+sales_marketing_cut = 0.35
+general_admin_cut = 0.35
+
+[deep]
+name = "Deep restructuring + price rise"
+revenue_change = -0.05
+gross_margin_change = 0.02
+research_development_cut = 0.50
+sales_marketing_cut = 0.60
+general_admin_cut = 0.50
